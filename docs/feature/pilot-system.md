@@ -9,7 +9,7 @@ Document pilots and their relationship with ships.
 
 ## Confirmed information
 
-- The Pilot system unlocks after a ship reaches Level 99 again following First Ascension and completes **Second Ascension**.
+- The Pilot system unlocks after a ship reaches Level 199 following First Ascension and completes **Second Ascension**.
 
 ## Details still to define
 

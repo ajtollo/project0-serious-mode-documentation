@@ -1,4 +1,4 @@
-# CTRL ZED — Core Defense System
+# Project Daemon — Core Defense System
 
 **Document status:** Initial system design  
 **Design status:** Core rules established; detailed balance and implementation values deferred  

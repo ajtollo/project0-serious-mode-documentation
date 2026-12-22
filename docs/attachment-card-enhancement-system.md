@@ -1,4 +1,4 @@
-# CTRL ZED Spinfo — Attachment Card Enhancement System
+# Project Daemon Spinfo — Attachment Card Enhancement System
 
 **Status:** Initial design / provisional  
 **Design reference:** Black Desert Online-style enhancement risk, with RPG-style enhancement grades.  

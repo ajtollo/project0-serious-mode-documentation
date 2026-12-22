@@ -1,5 +1,5 @@
 # Ship Ascension System
-**Project:** CTRL ZED Spinfo  
+**Project:** Project Daemon Spinfo  
 **Document type:** Game Design Document (GDD)  
 **Status:** Core design decisions confirmed; numerical balancing values remain provisional.
 
@@ -23,7 +23,7 @@ MK-III is the current maximum stage. Additional stages may be introduced in futu
 
 ## 2. Ascension Eligibility and Requirements
 
-Each Ascension requires the ship to reach **Ship Level 99**.
+Ship Level is one continuous number that never resets (confirmed 2026-12-22). Each Ascension requires the ship to reach its current level cap: **Level 99** for Ascension I and **Level 199** for Ascension II. Ascension I raises the cap from 99 to 199, so MK-II covers levels 100 to 199. Ascension II opens level 200, where MK-III and Pilots begin.
 
 Ship Level is the combined total of investments in the three primary upgrade categories:
 
@@ -43,7 +43,7 @@ Campaign 3-10 unlocks the Ascension feature and provides the first Ascension Key
 ### 2.2 Ascension II: MK-II to MK-III
 
 Requirements:
-- Ship has reached Level 99.
+- Ship has reached Level 199.
 - Player has enough Credits to pay the Ascension II cost.
 - Player has obtained the Ascension II Key Item through Campaign 10-10.
 
@@ -236,7 +236,7 @@ Recommended player flow:
 
 1. Player selects an eligible ship.
 2. Ascension screen displays the ship's current stage and next stage.
-3. The screen displays the Level 99 requirement.
+3. The screen displays the level requirement (99 or 199).
 4. The screen displays the required Key Item and where it is obtained.
 5. The screen displays the Credit cost based on current ship rarity and Ascension stage.
 6. The screen previews the universal stat bonus and feature unlock.
@@ -254,7 +254,7 @@ Ascension must be validated server-side.
 The server should verify:
 - The selected ship instance belongs to the player.
 - The ship is at the correct Ascension stage.
-- The ship has reached Level 99.
+- The ship has reached the required level: 99 for Ascension I, 199 for Ascension II.
 - The required Key Item has been obtained.
 - The player has sufficient Credits.
 - The Ascension operation has not already been applied.
@@ -277,7 +277,7 @@ Historical records should be append-only. Current ship state may be updated only
 
 - Ascension progression is linear: MK-I → MK-II → MK-III.
 - MK-III is the current maximum; later stages are reserved for future expansions.
-- Each Ascension requires Level 99.
+- Ascension I requires Level 99 and Ascension II requires Level 199, on one continuous level.
 - Ship Level is derived from the three category investment tracks.
 - Ascension does not reset Ship Level or category investments.
 - All existing stats and accumulated progression are preserved.
