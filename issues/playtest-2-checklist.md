@@ -10,6 +10,7 @@
 - The campaign runs from 1-1 to 10-10 and supports level 199. Pilots come after that.
 - Extra content: time trials, tickets and key items. Their rules are not decided yet.
 - The logbook is included, with its Inventory page. It replaces the Hangar tab and its side panel.
+- Core Skills are included, with Core AP (added 2026-12-22). Their open rules are in [Core Defense](../docs/core-defense-system.md).
 
 **Also included (proposed):** patrol and Endless.
 
@@ -86,6 +87,8 @@ Ships are not inventory items (confirmed 2026-12-22). See [Inventory](../docs/in
 - [ ] Battle uses individual ships and the new stats
 - [ ] Attachment and ascension bonuses apply in battle
 - [ ] Track damage, defense, support and kills per ship
+- [ ] **Decide:** which missions have a Core Skill, what the skills do, AP values, and what happens in an idle run (G9)
+- [ ] Core AP and the mission's Core Skill
 
 ## 8. Campaign and modes
 
@@ -130,6 +133,7 @@ Ships are not inventory items (confirmed 2026-12-22). See [Inventory](../docs/in
 - [ ] Logbook pages: Fleet and Build
 - [ ] New ship result
 - [ ] Run panel with live squad and leaderboards
+- [ ] Run screen: Core AP gauge and Core Skill button
 - [ ] Results screens point to Squad
 - [ ] "Peak reached" teaser at Lv 199
 
@@ -170,7 +174,7 @@ Ships are not inventory items (confirmed 2026-12-22). See [Inventory](../docs/in
 
 ## Not in this playtest (proposed)
 
-Ascension II, pilots, synthesis, salvage, co-op, Core Skills, cosmetics, and stages after 10-10.
+Ascension II, pilots, synthesis, salvage, co-op, cosmetics, and stages after 10-10.
 
 ## Build order (proposed)
 
