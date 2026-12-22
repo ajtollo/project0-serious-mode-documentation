@@ -12,7 +12,7 @@ What the player holds, and where they see it. The rules for each item stay in it
 - A bag button in the top bar opens the logbook at the Inventory. Its key, B, is proposed.
 - A logbook button beside it opens the logbook at Fleet. Its key, L, is proposed.
 - The logbook, with this page, is part of the [second playtest](../issues/playtest-2-checklist.md). It replaces the Hangar tab and its side panel.
-- The logbook uses the compact look: a two-page book as a centred pop-up, with the hub visible around it and the section tabs in its header.
+- The logbook uses the compact look: a two-page book as a centred pop-up, with the hub visible around it. It looks like a real book and has no logbook title. The section tabs are ribbons on its right edge.
 
 ## Groups (proposed)
 
@@ -33,9 +33,11 @@ What the player holds, and where they see it. The rules for each item stay in it
 
 ## UI: logbook Inventory page (planned)
 
-Drawn in the Figma file `CTRL-ZED Redesign`, page `DEV · In progress`, section `6 · Inventory (book view)`, each screen in lo-fi and hi-fi. In progress, not approved.
+Drawn in the Figma file `CTRL-ZED Redesign`, page `DEV · In progress`, section `6 · Inventory (book view)`, each screen in lo-fi and hi-fi. Replaced by the approved version below.
 
 Redrawn in lo-fi in the compact look with smaller items, 12 per page: screens I1s to I4s, section `6 · Inventory, smaller items (lo-fi)`. The content is the same. The hi-fi still shows the large book and items.
+
+Redrawn again in lo-fi with the same book look as the Hangar pages: screens I1n to I4n, section `6 · Inventory, book look (lo-fi, proposal 22 Dec 2026)`. Approved 2026-12-22. The hi-fi, screens I1h to I4h, is drawn from it in section `6 · Inventory, book look (hi-fi, 22 Dec 2026)`. Approved 2026-12-22 and on the page `★ Master · Hi-fi`, section `7 · Inventory`. Not in the game yet. Items use the poster card (look A, picked 2026-12-22): large art, a colour band with the rarity or type, and a dark name plate.
 
 - Confirmed: the inventory is a page in the logbook, and it does not list ships.
 - Proposed: everything below, which describes the drawing.
@@ -54,6 +56,7 @@ Item names, counts and ticket numbers in the drawing are placeholders. Drop sour
 
 ## Open questions
 
+- Whether the bag can be opened during a run.
 - The four groups and their names. Figma shortens them to Cards, Mats, Items and Keys.
 - Whether the "Side panel · F" button is dropped. The compact look leaves it out (proposed); the hi-fi still has it. No side panel version is drawn, and the logbook replaces the Hangar side panel.
 - Names of the enhancement materials, the Protection Item and the two Ascension keys.
