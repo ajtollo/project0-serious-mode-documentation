@@ -19,6 +19,7 @@ The goal is to keep project knowledge, specifications, architecture notes, and d
 | [Features](#features) | Feature specifications and behavior | To be documented |
 | [Development Workflow](#development-workflow) | Contribution and development conventions | Initial |
 | [Decision Records](#decision-records) | Important project and technical decisions | To be documented |
+| [Core Defense](docs/core-defense-system.md) | Core objective, Core AP and mission Core Skills | Initial design |
 | [Design Gaps](docs/design-gaps.md) | Open conflicts and missing design | Active |
 
 ## Project Overview
