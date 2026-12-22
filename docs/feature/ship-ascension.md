@@ -18,7 +18,7 @@ Document the milestone-based ascension progression for ships.
 ### Second Ascension
 
 - After First Ascension, the ship progresses through the additional leveling tier.
-- Reaching **Level 99 again** enables Second Ascension.
+- The level continues from 100 and never resets. Reaching **Level 199** enables Second Ascension (confirmed 2026-12-22).
 - Second Ascension unlocks the **Pilot** system.
 
 ## Progression sequence
@@ -36,7 +36,7 @@ First Ascension
 Additional Leveling Tier
         |
         v
-Level 99 again
+Level 100 → Level 199
         |
         v
 Second Ascension
@@ -47,7 +47,6 @@ Second Ascension
 ## Details still to define
 
 - Ascension costs and required materials
-- Whether ascension changes or resets ship levels
 - Any stat changes or bonuses granted by ascension
 - Whether ascension has additional requirements
 - Whether further ascension stages exist

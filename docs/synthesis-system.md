@@ -1,4 +1,4 @@
-# CTRL ZED SPINFO — Synthesis System
+# Project Daemon SPINFO — Synthesis System
 ## Game Design Document
 
 **Version:** 1.0  
@@ -164,7 +164,7 @@ Successful Synthesis consumes the donor. Failed Synthesis preserves it with redu
 
 ### Essence
 
-Essence is the dedicated Synthesis currency. It is earned by salvaging eligible non-premium inventory items, including:
+Essence is the dedicated Synthesis currency. It is earned by salvaging eligible non-premium ships and inventory items, including:
 - Ships.
 - Equipment and attachments.
 - Manufacturing materials.
@@ -243,7 +243,7 @@ Recalculate the preview immediately when the donor or selected attributes change
 Show recipient growth rates before and after, actual improvement for every selected attribute, donor consumption, and Essence spent. Apply the new growth profile immediately.
 
 ### Failure
-Show the failure, confirmation that the recipient is unchanged, donor durability before and after, durability lost, and Essence spent. Keep the donor in inventory if it remains eligible for future use or repair.
+Show the failure, confirmation that the recipient is unchanged, donor durability before and after, durability lost, and Essence spent. The player keeps the donor if it remains eligible for future use or repair.
 
 ## 12. Ship Lifecycle and History
 

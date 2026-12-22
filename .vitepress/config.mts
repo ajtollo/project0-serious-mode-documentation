@@ -2,8 +2,8 @@ import { defineConfig } from 'vitepress'
 import { buildSidebar } from './sidebar'
 
 export default defineConfig({
-  title: 'CTRL-ZED Docs',
-  description: 'Design documentation for CTRL-ZED (Project 0 — Serious Mode)',
+  title: 'Project Daemon Docs',
+  description: 'Design documentation for Project Daemon (Project 0 — Serious Mode)',
   lang: 'en',
   cleanUrls: true,
   lastUpdated: true,

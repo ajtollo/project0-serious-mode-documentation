@@ -1,4 +1,4 @@
-# CTRL ZED SPINFO
+# Project Daemon SPINFO
 ## Game Design Document — Ship Leveling & Upgrading
 
 **Document type:** Gameplay Systems GDD  
@@ -82,12 +82,12 @@ The planned progression milestones are:
 
 | Progression stage | Overall Ship Level ceiling |
 |---|---:|
-| Initial progression | 100 |
-| First expansion | 200 |
-| Second expansion | 300 |
+| MK-I | 99 |
+| MK-II, after Ascension I | 199 |
+| MK-III, after Ascension II | Starts at 200; ceiling to be defined |
 | Future expansions | To be defined |
 
-The first implementation should support the Level 100 ceiling. Later milestones can be introduced through progression expansions.
+The level is continuous and never resets (confirmed 2026-12-22). Level 199 is the peak for the second playtest and the demo, because level 200 belongs to Ascension II and Pilots.
 
 The exact unlock conditions for each expansion are not yet defined.
 
@@ -202,7 +202,7 @@ The player must confirm before resources are deducted.
 
 The ship cannot receive another category investment if the resulting Overall Ship Level would exceed the currently unlocked progression ceiling.
 
-For example, under the initial Level 100 ceiling, a ship at Level 100 cannot purchase another category investment.
+For example, under the initial Level 99 ceiling, a ship at Level 99 cannot purchase another category investment.
 
 The category tracks themselves do not have independent caps.
 
@@ -299,8 +299,8 @@ The current ship state can be updated only through validated operations. The ser
 | Starting Overall Ship Level | 1 |
 | Starting category investment | 0 in each category |
 | Overall level formula | 1 + sum of category investments |
-| Initial progression ceiling | Level 100 |
-| Later progression ceilings | 200, then 300 |
+| Initial progression ceiling | Level 99 |
+| Later progression ceilings | 199 after Ascension I; MK-III to be defined |
 | Independent category cap | None |
 | Category upgrade behavior | Automatically improves all attributes in that category |
 | Attribute growth | Uses the ship's current growth rate |
@@ -320,7 +320,7 @@ The following details are intentionally treated as configurable values or future
 3. Exact resource types used for upgrades.
 4. Final upgrade cost scaling.
 5. Exact respecialization fee.
-6. Unlock conditions for Level 200 and Level 300 progression.
+6. Level ceiling for MK-III.
 7. Attribute rounding and display precision.
 8. Whether any future expansion introduces additional progression mechanics.
 
