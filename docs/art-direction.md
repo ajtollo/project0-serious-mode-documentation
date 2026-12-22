@@ -1,6 +1,6 @@
 # Art direction
 
-> Status: Draft, 2026-12-22. Only the items under **Confirmed** are decisions.
+> Status: Partly decided (2026-12-22). Only the items under **Confirmed** are decisions.
 > Scope: Drawn art for Project Daemon: ships, pilots, enemies, the OS core, backgrounds, icons and item pictures
 
 This page is the source. A copy is on the Figma page [★ Game Assets](https://www.figma.com/design/mrEVizcVyqHC2gJnxx2QOc/CTRL-ZED-Redesign?node-id=418-25320), so update both.
@@ -11,6 +11,11 @@ This page is the source. A copy is on the Figma page [★ Game Assets](https://w
 
 - Every current picture and icon is a placeholder and will be redrawn.
 - The style is a bright, clean cartoon: thick dark navy outlines, flat bright colours, and dark blue space behind.
+- Battle characters are free-standing pictures, without the round badge.
+- A ship's own paint always shows its class. Rarity appears only on the card's band and label, always with the rarity's name.
+- Beyond rarity is white.
+- Light comes from the top left, all ships point the same way, and enemies never use white panels.
+- File sizes are the ones under [Files](#files).
 
 ## The look in one line
 
@@ -29,7 +34,7 @@ A bright, clean cartoon with thick dark outlines, set in deep blue cyberspace (c
 |---|---|---|
 | Outline | Thick dark navy around characters | Ink `#121735`, thicker outside than inside. No pure black |
 | Shading | Flat colour with a few hard-edged tones | One base, one shadow and one highlight per material. Soft blends only for glow |
-| Light | Mostly from above | Always from the top left |
+| Light | Mostly from above | Always from the top left (confirmed) |
 | Glow | Engines, visors, the OS core | Only on things that give off energy, never on the whole character |
 | Detail | Medium | Leave out any detail that disappears at 64 px |
 | Texture | None | No grain, brush marks, photos or pixel art |
@@ -54,18 +59,18 @@ These are the colours in the Figma file and in the game's interface.
 | Enforcer | Magenta and white | Twin-hulled, guns forward |
 | Analyst | Amber and white | Rounded body with a dish and a long sensor |
 
-**Rarity colours (in use on cards):** Common `#B7C3E6`, Rare cyan, Epic violet, Legendary amber, Mythic magenta. Beyond has no colour on a card yet.
+**Rarity colours (in use on cards):** Common `#B7C3E6`, Rare cyan, Epic violet, Legendary amber, Mythic magenta. Beyond is white (confirmed), not on a card yet.
 
-**Conflict to settle:** three rarities share a colour with a class: Rare with Hacker, Legendary with Analyst, Mythic with Enforcer. **Proposed:** the ship's own paint always shows its class. Rarity appears only on the card's band and label, always with the rarity's name.
+Three rarities share a colour with a class: Rare with Hacker, Legendary with Analyst, Mythic with Enforcer. That is why paint shows class and only the card shows rarity (confirmed).
 
 ## By type of art
 
 ### Ships
 
 - In use: three-quarter view from above, white panels with the class colour, glowing engines.
-- Proposed: all ships point the same way. Today the Hacker and Defender point up, and the Enforcer and Analyst point down-left.
+- Confirmed: all ships point the same way. The placeholders don't: the Hacker and Defender point up, and the Enforcer and Analyst point down-left.
 - Proposed: models of one class share its shape and colour, and differ in wings, weapons and engines.
-- Ascension should be visible on the ship. How is undecided.
+- How ascension shows on the ship is undecided and has its own ticket, [ajtollo/CTRL-ZED#105](https://github.com/ajtollo/CTRL-ZED/issues/105).
 
 ### Pilots
 
@@ -83,7 +88,7 @@ These are the colours in the Figma file and in the game's interface.
 | Botnet | Swarm of linked robots | Violet |
 
 - Proposed: bosses keep their family's idea and colour, with a new outline and more eyes, limbs or parts. A bigger copy is not enough.
-- Pink, green and orange are close to the Enforcer, Defender and Analyst colours. Proposed: enemies never use white panels, so shape and material separate the sides.
+- Pink, green and orange are close to the Enforcer, Defender and Analyst colours. Confirmed: enemies never use white panels, so shape and material separate the sides.
 
 ### OS core
 
@@ -121,7 +126,9 @@ Marked **HAND-DRAWN** in pink on the Figma page [★ Game Assets](https://www.fi
 | Icons | 18 | Core Skill and Core AP, Essence (proposed) |
 | Attachment cards, materials, blueprints | None | All of them, lists undecided |
 
-## Files (proposed)
+## Files
+
+The sizes are confirmed. The rest of this section is proposed, except leaving out the badge.
 
 | Art | Size to draw | Background |
 |---|---|---|
@@ -150,12 +157,6 @@ Marked **HAND-DRAWN** in pink on the Figma page [★ Game Assets](https://www.fi
 - [ ] Class or enemy family obvious without a label
 - [ ] Outline, light and shading match the shared rules
 - [ ] Looks right beside the finished art of its type
-
-## Open questions
-
-1. In battle, are characters shown inside round badges, as today, or as free-standing pictures?
-2. What colour is Beyond?
-3. How does a ship's look change with ascension?
 
 ## Related
 
