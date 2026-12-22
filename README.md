@@ -4,7 +4,7 @@
 > **Status:** Initial documentation foundation  
 > **Content format:** Markdown
 
-This repository is the central documentation source for **Project 0 — Serious Mode**. It is designed to be readable directly on GitHub now and reusable by a documentation website later.
+This repository is the central documentation source for **Project 0 — Serious Mode**. It is readable directly on GitHub and as a documentation website.
 
 The goal is to keep project knowledge, specifications, architecture notes, and decisions in one version-controlled place.
 
@@ -200,20 +200,20 @@ project0-serious-mode-documentation/
 
 This structure is a suggested direction, not a requirement to create every file immediately.
 
-## Future Documentation Website
+## Documentation Website
 
-The documentation should remain portable and independent of a specific website generator.
+The site is built with **VitePress** from the Markdown files in this repository. The configuration is in `.vitepress/`.
 
-A future documentation site can:
+- The menu is built from the folders, so a new page in `docs/` or `issues/` appears by itself.
+- "Last updated" dates and the "Recent changes" list on the home page come from the Git history.
+- Pages stay standard GitHub-flavored Markdown, so they remain readable on GitHub. Raw HTML is shown as text.
 
-- Read Markdown files as its content source.
-- Build navigation from a sidebar or configuration file.
-- Render relative links, code blocks, tables, and diagrams.
-- Publish the documentation without changing the underlying content.
-
-Possible platforms include **MkDocs**, **VitePress**, and **Docusaurus**. The final choice can be made when the project needs a published documentation site.
-
-Until then, standard GitHub-flavored Markdown is the source format.
+```bash
+npm install
+npm run dev          # local site that reloads as you edit
+npm run build        # the published build
+npm run check-links  # fails on broken internal links
+```
 
 ---
 
